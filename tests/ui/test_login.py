@@ -1,14 +1,5 @@
-import pytest
-from utils.driver_factory import create_driver
 from config.settings import BASE_URL, VALID_USER, VALID_PASSWORD, LOCKED_USER
 from pages.login_page import LoginPage
-
-
-@pytest.fixture
-def driver():
-    driver = create_driver()
-    yield driver
-    driver.quit()
 
 
 def test_valid_login_opens_inventory(driver):

@@ -1,16 +1,8 @@
 import pytest
-from utils.driver_factory import create_driver
 from config.settings import BASE_URL, VALID_USER, VALID_PASSWORD
 from pages.login_page import LoginPage
 from pages.inventory_page import InventoryPage
 from pages.cart_page import CartPage
-
-
-@pytest.fixture
-def driver():
-    driver = create_driver()
-    yield driver
-    driver.quit()
 
 
 @pytest.fixture
