@@ -30,6 +30,8 @@ Failed UI tests save a screenshot to `reports/screenshots/`. An HTML report is w
 ## CI
 
 GitHub Actions runs the suite on every push to `main`. Chrome runs headless on CI, controlled by the `CI` environment variable.
+
+
 ## Test coverage
 
 | File | What it covers |
