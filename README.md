@@ -30,3 +30,11 @@ Failed UI tests save a screenshot to `reports/screenshots/`. An HTML report is w
 ## CI
 
 GitHub Actions runs the suite on every push to `main`. Chrome runs headless on CI, controlled by the `CI` environment variable.
+## Test coverage
+
+| File | What it covers |
+|------|----------------|
+| `tests/ui/test_smoke.py` | The SauceDemo site loads with the expected title |
+| `tests/ui/test_login.py` | Valid login, locked-out user error, and empty username error |
+| `tests/ui/test_cart.py` | Adding a backpack updates the cart badge, and the item appears in the cart |
+| `tests/api/test_bookings.py` | Create, read, and missing-booking (404) requests on the Restful-Booker API |
