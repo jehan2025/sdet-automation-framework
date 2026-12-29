@@ -1,8 +1,9 @@
-from selenium import webdriver
 from config.settings import BASE_URL
+from utils.driver_factory import create_driver
+
 
 def test_site_loads():
-    driver = webdriver.Chrome()
+    driver = create_driver()
     try:
         driver.get(BASE_URL)
         assert "Swag Labs" in driver.title
